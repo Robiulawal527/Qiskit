@@ -1,0 +1,5 @@
+qiskit==2.6.3
+numpy>=2,<3
+jupyterlab>=4,<5
+ipykernel>=6
+nbclient>=0.10
